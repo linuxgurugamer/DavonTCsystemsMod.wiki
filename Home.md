@@ -1,6 +1,6 @@
 Welcome to the DavonTCsystemsMod wiki!
 
-1. Startup
+1. [Startup](https://github.com/linuxgurugamer/DavonTCsystemsMod/wiki/Startup)
 1. Main window
 1. Individual engine configuration
 1. [Center Thrust](https://github.com/linuxgurugamer/DavonTCsystemsMod/wiki/Center-Thrust)
