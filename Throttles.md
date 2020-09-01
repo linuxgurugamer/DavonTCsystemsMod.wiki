@@ -3,6 +3,7 @@
 The module can supply four additional throttles. To access these throttles right click on the module and select **TC systems** and then click the **Throttles** button. After setting engines to one of the additional throttles, see paragraph 3, these engines can be controlled by the corresponding sliders in this window.
 
 Controls: this button opens the Controls window:
+
 ![Controls](https://i.imgur.com/buB35CE.png)
 
 Here you can link keyboard keys or joystick axis to a throttle. Select the throttle you want to set.
