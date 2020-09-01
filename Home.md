@@ -3,7 +3,7 @@ Welcome to the DavonTCsystemsMod wiki!
 1. Startup
 1. Main window
 1. Individual engine configuration
-1. Center Thrust
+1. [Center Thrust](https://github.com/linuxgurugamer/DavonTCsystemsMod/wiki/Center-Thrust)
 1. Throttles
 1. Creating a ship profile
 1. Pro tips
