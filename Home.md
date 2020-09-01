@@ -6,3 +6,4 @@ Welcome to the DavonTCsystemsMod wiki!
 1. Center Thrust
 1. Throttles
 1. Creating a ship profile
+1. Pro tips
