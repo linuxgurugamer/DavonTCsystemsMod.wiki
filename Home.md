@@ -1,8 +1,8 @@
 Welcome to the DavonTCsystemsMod wiki!
 
-[Startup]
-[Main window]
-[Individual engine configuration]
-[Center Thrust]
-[Throttles]
-[Creating a ship profile]
+1. Startup
+1. Main window
+1. Individual engine configuration
+1. Center Thrust
+1. Throttles
+1. Creating a ship profile
